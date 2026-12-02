@@ -43,7 +43,7 @@ function открыть(count = selected.count, shares = selected.shares) {
   peopleRequest++;
   selected = presets.find(p => p.count === count && p.shares === shares)
     || presets.find(p => p.count === count && p.shares === 0);
-  подготовитьОкно('frame.html?v=f11e84f4139f1e5c&preset=' + selected.id + '&toolbar=' + selectedToolbar + '&entry=' + selectedEntry + (presenterPlugin?'':'&plugin=false') + (touchPreview?'&input=touch':''));
+  подготовитьОкно('frame.html?v=0f7c213703ea91d6&preset=' + selected.id + '&toolbar=' + selectedToolbar + '&entry=' + selectedEntry + (presenterPlugin?'':'&plugin=false') + (touchPreview?'&input=touch':''));
   запомнить();
   нарисовать();
   вписать();
